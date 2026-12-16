@@ -1,5 +1,5 @@
-# Ciclope Pro Camera: assistenza
+# Ciclope Pro Camera: support
 
-Pagine di assistenza e informativa sulla privacy: https://antonellogaletta.github.io/ciclope-support/
+Support and privacy policy, in English and Italian: https://antonellogaletta.github.io/ciclope-support/
 
-Per un problema apri una issue. Le issue sono pubbliche: non inserire dati personali.
+To report a problem, open an issue. Issues are public: please leave personal data out.
